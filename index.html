@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Calculator</title>
+    <style>
+    *{
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body{
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0;
+    }
+
+    .calculator{
+      background: #fff;
+      padding: 25px;
+      width: 350px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    }
+
+    .calculator h2{
+      text-align: center;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    .input-group{
+      display: flex;
+      gap: 10px;
+    }
+
+    .input-group input{
+      flex: 1;
+      padding: 10px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    .input-group button{
+      padding: 10px 15px;
+      font-size: 16px;
+      background: #667eea;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .input-group button:hover{
+      background: #556cd6;
+    }
+
+    .expense-list{
+      margin-top: 15px;
+      max-height: 150px;
+      overflow-y: auto;
+    }
+
+    .expense-item{
+      display: flex;
+      justify-content: space-between;
+      padding: 8px;
+      border-bottom: 1px solid #eee;
+      font-size: 15px;
+    }
+
+    .total{
+      margin-top: 15px;
+      text-align: center;
+      font-size: 18px;
+      font-weight: bold;
+      color: #333;
+    }
+    </style>
+</head>
+<body>
+    <div class="calculator">
+        <h2>Expense Calculator</h2>
+
+        <div class="input-group">
+        <input type="text" id="expenseInput" placeholder="Enter expense amount">
+        <button id="addBtn">Add</button>
+        </div>
+
+        <div class="expense-list" id="expenseList"></div>
+
+        <div class="total">
+        Total: <span id="totalAmount">0</span> ৳
+        </div>
+    </div>
+    <script src="script.js"></script>
+
+</body>
+</html>
